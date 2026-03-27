@@ -1,0 +1,46 @@
+[versions]
+# plugins
+kotlin = "2.3.0"
+ktlintGradle = "14.0.1"
+ktor = "3.3.3"
+kotlinxSerialization = "2.3.0"
+shadow = "9.3.1"
+# libraries
+jackson = "2.21.0"
+kaml = "0.104.0"
+koin = "4.1.1"
+kotlinLogging = "7.0.14"
+kotest = "6.1.0"
+logback = "1.5.25"
+
+[plugins]
+kotlin = { id = "org.jetbrains.kotlin.jvm", version.ref = "kotlin"}
+ktlint = { id = "org.jlleitschuh.gradle.ktlint", version.ref = "ktlintGradle"}
+ktor = { id = "io.ktor.plugin", version.ref = "ktor" }
+kotlinxSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlinxSerialization" }
+shadow = { id = "com.gradleup.shadow", version.ref = "shadow"}
+
+[libraries]
+jacksonJsr310 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jsr310", version.ref = "jackson"}
+kaml = { module = "com.charleskorn.kaml:kaml", version.ref = "kaml" }
+koinBom = { module = "io.insert-koin:koin-bom", version.ref = "koin" }
+koinCore = { module = "io.insert-koin:koin-core" }
+koinKtor = { module = "io.insert-koin:koin-ktor" }
+koinSlf4j = { module = "io.insert-koin:koin-logger-slf4j" }
+kotlinLogging = { module = "io.github.oshai:kotlin-logging", version.ref = "kotlinLogging" }
+kotestAssertions = { module = "io.kotest:kotest-assertions-core" }
+kotestReporterHtml = { module = "io.kotest:kotest-extensions-htmlreporter", version.ref = "kotest" }
+kotestReporterXml = { module = "io.kotest:kotest-extensions-junitxml", version.ref = "kotest" }
+kotestRunner = { module = "io.kotest:kotest-runner-junit5", version.ref = "kotest" }
+ktorClientContentNegotiation = { module = "io.ktor:ktor-client-content-negotiation" }
+ktorServerAuth = { module = "io.ktor:ktor-server-auth" }
+ktorServerCallId = { module = "io.ktor:ktor-server-call-id" }
+ktorServerCallLogging = { module = "io.ktor:ktor-server-call-logging" }
+ktorServerContentNegotiation = { module = "io.ktor:ktor-server-content-negotiation" }
+ktorServerCore = { module = "io.ktor:ktor-server-core" }
+ktorServerForwardedHeader = { module = "io.ktor:ktor-server-forwarded-header" }
+ktorServerNetty = { module = "io.ktor:ktor-server-netty" }
+ktorServerSerializationJackson = { module = "io.ktor:ktor-serialization-jackson" }
+ktorServerStatusPages = { module = "io.ktor:ktor-server-status-pages" }
+ktorServerTestHost = { module ="io.ktor:ktor-server-test-host" }
+logback = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
